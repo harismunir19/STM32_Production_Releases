@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<configuration version="1.0.0">
+    <device>
+        <mcu>STM32F103RBT6</mcu>
+        <flash_size_bytes>131072</flash_size_bytes>
+        <flash_page_size_bytes>1024</flash_page_size_bytes>
+    </device>
+    <firmware>
+        <bootloader address="0x08000000" />
+        <application_a address="0x08004400" />
+        <application_b address="0x08012400" />
+    </firmware>
+</configuration>

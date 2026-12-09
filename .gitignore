@@ -1,0 +1,17 @@
+# Private signing material
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+.env
+keys/
+private_keys/
+
+# Generated release assets
+/release_manifest.json
+/release_manifest.sig
+
+# Temporary files
+*.tmp
+__pycache__/
