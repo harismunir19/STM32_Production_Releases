@@ -1,5 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<configuration version="1.0.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration version="1.1.0">
     <device>
         <mcu>STM32F103RBT6</mcu>
         <flash_size_bytes>131072</flash_size_bytes>
@@ -8,6 +8,12 @@
     <firmware>
         <bootloader address="0x08000000" />
         <application_a address="0x08004400" />
-        <application_b address="0x08012400" />
+        <application_b address="0x08011400" />
     </firmware>
+    <persistent_storage address="0x0801E000" size_bytes="8192">
+        <configuration_a address="0x0801E000" size_bytes="1024" />
+        <configuration_b address="0x0801E400" size_bytes="1024" />
+        <certificate_a address="0x0801E800" size_bytes="3072" />
+        <certificate_b address="0x0801F400" size_bytes="3072" />
+    </persistent_storage>
 </configuration>
